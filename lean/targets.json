@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-194659-648E-IntegerSetsHaveLinearSidonSubsetsOfHigherPowers",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "819dcbe486ba8461041225189d73990ef41e6190e4e0d6b2d69c689637364da5",
+      "source": {
+        "revision": "3f68431a5fbea9c209ddf2a7f7ebbfe7c3980371",
+        "path": "README.md",
+        "sha256": "016e58e7db6bb35d37b1def4573131527fcde9b14c25e84b80e7ef2e6845d61c",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 7, printed p. 109, PDF p. 21, last inequality in the nonlinear-equations paragraph, for exponents three and above.",
+        "prior_credit": "Erdős proposed the linear lower bound for exponents at least three immediately after the uniform squares question."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $k\\ge 3$, is there a real constant $c_k>0$ such that every nonempty finite set $A\\subseteq\\mathbb{Z}$ admits a Sidon set $S\\subseteq\\{a^k:a\\in A\\}$ with $|S|>c_k|A|$?",
+          "title": "Do integer sets have linear-size Sidon subsets of higher powers?",
+          "value": "The target makes the dependence of the proportional lower bound on the exponent explicit for arbitrary integer base sets."
+        },
+        "zh": {
+          "statement": "是否对每个整数 $k\\ge 3$，都存在实常数 $c_k>0$，使每个非空有限集合 $A\\subseteq\\mathbb{Z}$ 都有 Sidon 集 $S\\subseteq\\{a^k:a\\in A\\}$ 满足 $|S|>c_k|A|$？",
+          "title": "整数集的高次幂值中是否总有线性规模的 Sidon 子集？",
+          "value": "目标明确比例下界只依赖幂次，并对任意整数底数集合有效。"
+        }
+      }
+    }
+  }
 }
